@@ -26,4 +26,4 @@ Use the `container`
 class for a 75% wide wide container and use the `container-full` class for a 100% wide container.
 
 ## Now what?
-That's about it. To get started with the grid, read the grid docs and to learn about the other components, read the component docs.
+That's about it. To get started with the grid, read the [grid docs](The Grid) and to learn about the other components, read the [components docs](Components).
