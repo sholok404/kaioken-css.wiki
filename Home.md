@@ -7,12 +7,9 @@ UI components like navbar and footer and some other styles for making your webpa
 ## Getting Started
 
 To get started, download the kaioken.css file and link it to your webpage.
-To get started with the grid system, read [grid.md](docs/grid.md). For documentation
-on the other components, read [components.md](docs/components.md)
+To get started with the grid system, read [the grid docs](The Grid). For documentation
+on the other components, read [the components docs](Components)
 
-## Contributing
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
 
 ## Authors
 
@@ -20,7 +17,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduc
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
+This project is licensed under the MIT License.
 
 ## Acknowledgments
 
