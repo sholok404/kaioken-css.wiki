@@ -1,5 +1,3 @@
-# The Kaioken CSS Grid
-
 The Kaioken CSS grid system is much like the Bootstrap one in the sense that it consists of
 12 different columns. The grid system is made with flexbox however, after reaching the 450px
 breakpoint it turns into a single column webpage as the columns become too small and look
