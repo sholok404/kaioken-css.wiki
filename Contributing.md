@@ -1,5 +1,3 @@
-# Contributing
-
 First of all, thanks for even considering contributing to this repository. After all,
 it's people like you who are the real heroes of the hacker subculture.
 
