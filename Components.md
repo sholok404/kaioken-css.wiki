@@ -1,8 +1,3 @@
-# Kaioken Times Twoooo!(components)
-
-There are not a lot of components in Kaioken CSS and even the ones included
-are very stripped down.
-
 ## Navbar
 
 The navbar is very simple. It basically removes any styling from lists and links.
