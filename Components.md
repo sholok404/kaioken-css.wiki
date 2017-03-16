@@ -4,37 +4,31 @@ The navbar is very simple. It basically removes any styling from lists and links
 
 ### Vertical navbar:
 ```
-<nav class="navbar">
-    <ul>
-        <li><a href="#">Link</a></li>
-        <li><a href="#">Link</a></li>
-        <li><a href="#">Link</a></li>
-        <li><a href="#">Link</a></li>
-    </ul>
-</nav>
+<ul class="nav">
+    <li class="nav-item"><a href="#">Link</a></li>
+    <li class="nav-item"><a href="#">Link</a></li>
+    <li class="nav-item"><a href="#">Link</a></li>
+    <li class="nav-item"><a href="#">Link</a></li>
+</ul>
 ```
 ### Horizontal navbar:
 ```
-<nav class="navbar">
-    <ul class="grid grid-around">
-        <li><a class="col-1" href="#">Link</a></li>
-        <li><a class="col-1" href="#">Link</a></li>
-        <li><a class="col-1" href="#">Link</a></li>
-        <li><a class="col-1" href="#">Link</a></li>
-    </ul>
-</nav>
+<ul class="nav grid">
+    <li class="nav-item col-1"><a href="#">Link</a></li>
+    <li class="nav-item col-1"><a href="#">Link</a></li>
+    <li class="nav-item col-1"><a href="#">Link</a></li>
+    <li class="nav-item col-1"><a href="#">Link</a></li>
+</ul>
 ```
 
 ### Horizontal fixed navbar:
 ```
-<nav class="navbar navbar-fixed">
-    <ul class="grid grid-around">
-        <li><a class="col-1" href="#">Link</a></li>
-        <li><a class="col-1" href="#">Link</a></li>
-        <li><a class="col-1" href="#">Link</a></li>
-        <li><a class="col-1" href="#">Link</a></li>
-    </ul>
-</nav>
+<ul class="nav nav-fixed grid">
+    <li class="nav-item col-1"><a href="#">Link</a></li>
+    <li class="nav-item col-1"><a href="#">Link</a></li>
+    <li class="nav-item col-1"><a href="#">Link</a></li>
+    <li class="nav-item col-1"><a href="#">Link</a></li>
+</ul>
 ```
 
 ## Footer
