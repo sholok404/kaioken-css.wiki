@@ -22,8 +22,7 @@ Installing Kaioken CSS is very simple. Just link the kaioken.css file to your we
 The Kaioken CSS grid is quite different from the existing ones. The first thing is that it is possible to add working columns which don't have the sum of 12. As long as they're the same size it will work perfectly fine.
 
 First you have to use the `grid` class to create a container for your grid. Create columns using the `col-*` class.
-Replace the '*' with a number between 1 to 12 depending on how big you want it to be. Then there are the other classes like:
-
+Replace the '*' with a number between 1 to 12 depending on how big you want it to be. Basically, it specifies what amount of space inside the grid the column should take up. Then there are the other classes like:
 ### Grid
 * grid-between: put an equal amount of space between the columns
 * grid-around: put an equal amount of space around the columns
