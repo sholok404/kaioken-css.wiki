@@ -9,9 +9,7 @@ See [the 'Examples' page](Examples).
 
 ## Getting Started
 
-To get started, download the kaioken.css file and link it to your webpage.
-To get started with the grid system, read [the grid docs](The Grid). For documentation
-on the other components, read [the components docs](Components)
+To get started, download the kaioken.css file and link it to your webpage. See [documentation](Documentation) for details.
 
 ## Contributing
 
