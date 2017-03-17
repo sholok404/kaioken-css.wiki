@@ -4,6 +4,9 @@ Kaioken CSS is a no-nonsense, easy to use and powerful CSS framework, created
 by [Syed Subeh-Sadik Sholok](https://sholok404.github.io). It comes with a flexbox grid system, basic
 UI components like navbar and footer and some other styles for making your webpage responsive.
 
+## Examples:
+See [the 'Examples' page](Examples).
+
 ## Getting Started
 
 To get started, download the kaioken.css file and link it to your webpage.
@@ -25,6 +28,3 @@ This project is licensed under the MIT License.
 ## Acknowledgments
 
 * Normalize.css
-
-## Use Cases:
-See [the 'Used in' page](Used in) for details.
