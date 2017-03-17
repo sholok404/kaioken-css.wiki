@@ -1,0 +1,2 @@
+## Holy Grail Layout
+At its core, the Holy Grail Layout is a page with a header, footer, and three columns. The center column contains the main content, and the left and right columns contain supplemental content like ads or navigation. There a lot of methods for implementing this. I chose to use my framework for implementing this: [Holy Shit Layout](https://codepen.io/Sholok404/pen/Opmwpr).
