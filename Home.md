@@ -25,3 +25,6 @@ This project is licensed under the MIT License.
 ## Acknowledgments
 
 * Normalize.css
+
+## Use Cases:
+See [the 'Used in' page](Used in) for details.
