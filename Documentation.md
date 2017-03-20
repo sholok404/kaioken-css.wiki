@@ -39,28 +39,28 @@ _(tags with appropriate `.col-*` classes)_. Note that numbers in `.col-*` should
 
 ### Other grid classes
 You can add these in the grids.
-* grid-between: put an equal amount of space between the columns
-* grid-around: put an equal amount of space around the columns
-* grid-top: put everything at the top
-* grid-bottom: put everything at the bottom
-* grid-middle: vertically center your columns
-* grid-start: put your columns first
-* grid-center: horizontally center your columns
-* grid-end: align everything at the end
-* grid-vertical: make the grid vertical
+* `grid-between`: put an equal amount of space between the columns
+* `grid-around`: put an equal amount of space around the columns
+* `grid-top`: put everything at the top
+* `grid-bottom`: put everything at the bottom
+* `grid-middle`: vertically center your columns
+* `grid-start`: put your columns first
+* `grid-center`: horizontally center your columns
+* `grid-end`: align everything at the end
+* `grid-vertical`: make the grid vertical
 
 ### Other column classes
 You can add these in the child elements of the grid.
-* col-first: align itself to the left
-* col-last: align itself to the right
+* `col-first`: align itself to the left
+* `col-last`: align itself to the right
 
 
 ## Media classes:
-* img: makes images responsive
-* video: makes videos responsive
+* `img`: makes images responsive
+* `video`: makes videos responsive
 
 ## Helper classes:
-* hidden: hides something visually from screen readers
-* invisible: hides something visually from screen readers without affecting the layout
-* text-center: (self explanatory)
-* clearfix: Google it up
+* `hidden`: hides something visually from screen readers
+* `invisible`: hides something visually from screen readers without affecting the layout
+* `text-center`: (self explanatory)
+* `clearfix`: Google it up
