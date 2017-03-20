@@ -53,3 +53,14 @@ You can add these in the grids.
 You can add these in the child elements of the grid.
 * col-first: align itself to the left
 * col-last: align itself to the right
+
+
+## Media classes:
+* img: makes images responsive
+* video: makes videos responsive
+
+## Helper classes:
+* hidden: hides something visually from screen readers
+* invisible: hides something visually from screen readers without affecting the layout
+* text-center: (self explanatory)
+* clearfix: Google it up
