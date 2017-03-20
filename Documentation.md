@@ -21,8 +21,9 @@ Installing Kaioken CSS is very simple. Just link the kaioken.css file to your we
 ## The Grid
 The Kaioken CSS grid is very similar to that of Bootstrap; it has 12 columns so you don't have to learn anything new to get started. However, it also has many more features unavailable in Bootstrap.
 
-To create a grid, use the `grid` class. It will create a container for you to place your columns in. As mentioned before, the limit is 12 columns. More than that and it will stack no matter the viewport. If you don't want to use each column individually, you can group them to create wider columns. So, to create the layout you want, create a grid (<div class="grid">). Then, add the desired number of columns
-(tags with appropriate .col-* classes). Note that numbers in .col*-* should always add up to 12 for each row.
+To create a grid, use the `grid` class. It will create a container for you to place your columns in. As mentioned before, the limit is 12 columns. More than that and it will stack no matter the viewport. If you don't want to use each column individually, you can group them to create wider columns. So, to create the layout you want, create a grid 
+(`<div class="grid">`). Then, add the desired number of columns 
+(tags with appropriate `.col-*` classes). Note that numbers in `.col-*` should always add up to 12 for each row.
 
 ### Example:
 ```
