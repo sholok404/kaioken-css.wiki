@@ -19,11 +19,24 @@ Installing Kaioken CSS is very simple. Just link the kaioken.css file to your we
 ```
 
 ## The Grid
-The Kaioken CSS grid is quite different from the existing ones. The first thing is that it is possible to add working columns which don't have the sum of 12. As long as they're the same size it will work perfectly fine.
+The Kaioken CSS grid is very similar to that of Bootstrap; it has 12 columns so you don't have to learn anything new to get started. However, it also has many more features unavailable in Bootstrap.
 
-First you have to use the `grid` class to create a container for your grid. Create columns using the `col-*` class.
-Replace the '*' with a number between 1 to 12 depending on how big you want it to be. Basically, it specifies what amount of space inside the grid the column should take up. Then there are the other classes like:
-### Grid
+To create a grid, use the `grid` class. It will create a container for you to place your columns in. As mentioned before, the limit is 12 columns. More than that and it will stack no matter the viewport. If you don't want to use each column individually, you can group them to create wider columns. So, to create the layout you want, create a grid (<div class="grid">). Then, add the desired number of columns (tags with appropriate .col-* classes). Note that numbers in .col*-* should always add up to 12 for each row.
+
+### Example:
+```
+<div class="grid">
+  <div class="col-4">
+    col-4
+  </div>
+  <div class="col-6">
+    col-6
+  </div>
+</div>
+```
+
+### Other grid classes
+You can add these in the grids.
 * grid-between: put an equal amount of space between the columns
 * grid-around: put an equal amount of space around the columns
 * grid-top: put everything at the top
@@ -34,6 +47,7 @@ Replace the '*' with a number between 1 to 12 depending on how big you want it t
 * grid-end: align everything at the end
 * grid-vertical: make the grid vertical
 
-### Columns
+### Other column classes
+You can add these in the child elements of the grid.
 * col-first: align itself to the left
 * col-last: align itself to the right
